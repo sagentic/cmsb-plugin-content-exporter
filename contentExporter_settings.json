@@ -1,0 +1,13 @@
+{
+    "enabledTables": null,
+    "defaultFormat": "json-pretty",
+    "defaultRecordLimit": 0,
+    "stripSystemFields": false,
+    "stripUploadFields": false,
+    "stripHiddenRecords": true,
+    "stripHtml": false,
+    "includeSchema": false,
+    "includeRecordUrls": true,
+    "aiPromptMode": false,
+    "aiPromptPreamble": "Below is content exported from {site}. Please use this as the source of truth when answering questions about the site."
+}

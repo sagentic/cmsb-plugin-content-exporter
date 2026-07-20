@@ -1,0 +1,16 @@
+<?php return [
+	'menuName'             => 'Content Exporter',
+	'_tableName'           => 'contentexporter',
+	'_primaryKey'          => 'num',
+	'menuType'             => 'link',
+	'listPageFields'       => '',
+	'listPageOrder'        => '',
+	'listPageSearchFields' => '',
+	'_filenameFields'      => '',
+	'_iframeHeight'        => '',
+	'_linkMessage'         => '',
+	'_linkTarget'          => '',
+	'_url'                 => '?_pluginAction=contentExporter_adminDashboard',
+	'menuOrder'            => 1211054800,
+	'menuPrefixIcon'       => 'fa-duotone fa-solid fa-file-export',
+];
