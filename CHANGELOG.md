@@ -1,5 +1,13 @@
 # Changelog
 
+## Version 1.01 (2026-12-11)
+
+### CMS Builder 4.0
+
+-   Read-only pages (dashboard, lists, forms, help) are registered with `allowGetWithParams`, so links and bookmarks to them open again under CMS Builder 4.0 instead of showing its "Run this plugin action?" page
+-   Fixed: the download's CSRF check compared an unset session value with itself, so it always passed. Downloads now need the token the export form posts
+-   Works on CMS Builder 3.84 and 4.0
+
 ## Version 1.00 (2026-05-05)
 
 - Fixed: Format dropdown was being ignored on second submission because the download form was nested inside the dashboard form (HTML doesn't allow nested forms — the outer form was silently closed). Download now uses a JavaScript-built standalone form.

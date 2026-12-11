@@ -221,7 +221,7 @@ function contentExporter_adminDashboard(): void
 		// Big, obvious copy button — primary action right above the output
 		// Download uses a JS-built form (not a nested <form>) so the outer form stays valid.
 		$content .= '<div style="margin-bottom:12px;display:flex;align-items:center;flex-wrap:wrap;gap:8px">';
-		$content .= '<button type="button" id="contentExporter_copyBtn" class="btn btn-primary btn-lg" onclick="contentExporter_copyOutput()" style="font-weight:600">';
+		$content .= '<button type="button" id="contentExporter_copyBtn" class="btn btn-outline-info btn-copy btn-lg" onclick="contentExporter_copyOutput()" style="font-weight:600">';
 		$content .= '<i class="fa-duotone fa-solid fa-copy" aria-hidden="true"></i> ' . t('Copy to Clipboard');
 		$content .= '</button>';
 		$content .= '<button type="button" class="btn btn-default btn-lg" onclick="contentExporter_downloadFile()">';
@@ -319,8 +319,8 @@ function contentExporter_downloadFile() {
  */
 function contentExporter_download(): void
 {
-	// CSRF check — the download endpoint streams data, so validate the CMSB token
-	// that adminUI() injects into the dashboard form (posted here via the JS-built form).
+	// Runs only from a post with the CSRF token: contentExporter_downloadFile() copies the dashboard form, _csrf included.
+	// (The old check compared an unset _CSRFToken session value with itself, so it always passed.)
 	security_dieOnInvalidCsrfToken();
 
 	$settings = contentExporter_loadSettings();
