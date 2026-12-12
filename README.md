@@ -54,7 +54,7 @@ When you need to hand a section (FAQs, Articles, Services, etc.) — or your who
 
 ## Compatibility
 
-- CMS Builder 3.50+
+- CMS Builder 3.84 or higher (CMS Builder 4.0 supported)
 - PHP 8.0+ (uses `match`, `str_starts_with`, `str_contains`, `array_intersect`, etc.)
 
 ## License
