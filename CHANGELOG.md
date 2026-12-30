@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 1.02 (2026-12-30)
+
+-   The retired Hashtags section is no longer on the auto-excluded list
+
 ## Version 1.01 (2026-12-11)
 
 ### CMS Builder 4.0

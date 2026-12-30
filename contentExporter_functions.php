@@ -53,7 +53,6 @@ function contentExporter_getAutoExcludedTables(): array
 		'accounts',
 		'convert_to_webp',
 		'counters',
-		'hashtags',
 		'indexnow',
 		'indexnow_log',
 		'linkchecker_results',

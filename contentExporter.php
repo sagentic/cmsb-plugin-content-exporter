@@ -2,7 +2,7 @@
 /*
 Plugin Name: Content Exporter
 Description: Export website content directly from the database in multiple formats (JSON, Markdown, CSV, XML, YAML, SQL, HTML, Text) for use with developers and AI assistants.
-Version: 1.01
+Version: 1.02
 CMS Version Required: 3.50
 Author: Sagentic Web Design
 Author URI: https://www.sagentic.com
